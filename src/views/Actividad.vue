@@ -29,400 +29,615 @@ export default {
       preguntas: [
         {
           id: 1,
-          texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+          texto: '¿Qué permite fortalecer una ventaja competitiva sostenible?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
               texto:
-                'Seleccionar y editar capas que identifican márgenes, pistas y componentes.',
+                'El análisis permanente de los resultados organizacionales.',
               esCorrecta: true,
             },
             {
+              id: 'b',
+              texto: 'El incremento ocasional de las ventas obtenidas.',
+              esCorrecta: false,
+            },
+            {
               id: 'c',
-              texto: 'Ajustar automáticamente las pistas de cada componente.',
+              texto: 'La modificación frecuente del mercado objetivo.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Modificar el tamaño de los componentes.',
+              texto: 'La reducción temporal de los recursos disponibles.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto:
-            'Lo sentimos, su respuesta no es la correcta. <em>Board</em> del <em>software</em> EAGLE.',
+          mensaje_correcto: 'Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 2,
-          texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
+          texto: '¿Qué representa la cuota de participación en el mercado?',
+          imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'El valor financiero de una organización.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: '<em>Auto</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: '<em>Text</em>',
+              texto: 'La proporción del mercado alcanzada por la organización.',
               esCorrecta: true,
             },
             {
+              id: 'c',
+              texto: 'El número de procesos desarrollados internamente.',
+              esCorrecta: false,
+            },
+            {
               id: 'd',
-              texto: '<em>Route</em>',
+              texto: 'La cantidad de estrategias implementadas anualmente.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto: 'Ha acertado la respuesta.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: '@/assets/actividad/imagen1.png',
+          texto:
+            '¿Con qué debe guardar coherencia el posicionamiento organizacional?',
+          imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Para borrar conexiones.',
+              texto: 'Con el volumen total de ventas.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto:
-                'Para cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'Con el comportamiento histórico del sector.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Para agregar nuevas capas.',
-              esCorrecta: false,
+              texto: 'Con los objetivos y la ventaja competitiva.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'Para resaltar conexiones de pines.',
-              esCorrecta: true,
+              texto: 'Con el número de competidores existentes.',
+              esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto: 'Ha acertado la respuesta.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 4,
+          texto: '¿Cuál es el propósito principal de un indicador estratégico?',
+          imagen: '@/assets/actividad/imagen4.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Elaborar nuevas estrategias comerciales.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Diseñar campañas de comunicación digital.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Incrementar automáticamente la competitividad.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Evaluar resultados para apoyar decisiones estratégicas.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto: 'Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 5,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
+            '¿Qué favorece la interpretación de los indicadores de gestión?',
+          imagen: '@/assets/actividad/imagen5.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Comprender el desempeño de las estrategias implementadas.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Sustituir el direccionamiento organizacional existente.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Eliminar la necesidad de analizar resultados.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Definir automáticamente nuevas metas comerciales.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: 'Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 6,
+          texto: '¿Qué relación deben mantener los indicadores de gestión?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Text</em>',
+              texto: 'Con los objetivos de mercadeo establecidos.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: '<em>Board</em>',
-              esCorrecta: true,
-            },
-            {
-              id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto:
-                'Enrutar manualmente las pistas que no se ajustaron automáticamente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Resaltar las conexiones de los pines.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'Crear una nueva capa en el diseño.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto:
-                'Cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 6,
-          texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Borrar componentes.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Ajustar automáticamente las pistas en cada componente.',
+              texto: 'Con los objetivos organizacionales definidos.',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Crear nuevas conexiones de pines.',
+              texto: 'Con los recursos tecnológicos disponibles.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Seleccionar y editar capas.',
+              texto: 'Con los procesos administrativos internos.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto: 'Ha acertado la respuesta.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 7,
           texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
+            '¿Qué permite identificar el análisis de resultados estratégicos?',
           imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Colocar los componentes en un solo bloque.',
+              texto: 'Nuevos segmentos del mercado objetivo.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Agrupar los componentes en bloques funcionales.',
-              esCorrecta: true,
+              texto: 'Únicamente fortalezas organizacionales.',
+              esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Alinear todos los terminales a la derecha.',
-              esCorrecta: false,
+              texto: 'Oportunidades de mejora para las estrategias.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'Colocar los terminales lo más alejados posible.',
+              texto: 'Cambios en la estructura organizacional.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto: 'Ha acertado la respuesta.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 8,
           texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
-          imagen: '@/assets/actividad/imagen2.png',
+            '¿Qué aspecto fortalece directamente el posicionamiento organizacional?',
+          imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto: 'La ventaja competitiva desarrollada.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'El incremento del número de proveedores.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto: 'La reducción de costos administrativos.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
+              texto: 'La coherencia entre estrategia y diferenciación.',
+              esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto: 'Ha acertado la respuesta.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 9,
-          texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: '@/assets/actividad/imagen3.png',
+          texto: '¿Qué favorece la optimización estratégica organizacional?',
+          imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
+              texto: 'El análisis permanente de los resultados obtenidos.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
+              texto: 'La modificación constante de los objetivos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'El aumento del número de competidores.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'La sustitución de todos los indicadores.',
+              esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto: 'Ha acertado la respuesta.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 10,
-          texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: '@/assets/actividad/imagen3.png',
+          texto: '¿Qué debe respaldar la selección de una estrategia?',
+          imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto: 'El comportamiento histórico del sector.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'El análisis estratégico de la organización.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'La interpretación de la información disponible.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'La variación permanente del mercado.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto: 'Ha acertado la respuesta.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 11,
-          texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
-          imagen: '@/assets/actividad/imagen3.png',
+          texto: '¿Qué permite evaluar un indicador de gestión estratégica?',
+          imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'El desempeño de las estrategias implementadas.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'El comportamiento de los proveedores externos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'La distribución física de la organización.',
               esCorrecta: true,
             },
+            {
+              id: 'd',
+              texto: 'La estructura del organigrama institucional.',
+              esCorrecta: false,
+            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto: 'Ha acertado la respuesta.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
+            '¿Qué debe considerarse al interpretar un indicador estratégico?',
+          imagen: '@/assets/actividad/imagen2.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'El contexto donde se obtuvieron los resultados.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'La cantidad de áreas de la organización.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'El número de colaboradores disponibles.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'La antigüedad de la empresa evaluada.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: 'Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 13,
+          texto: '¿Qué propósito cumple el ajuste de una estrategia?',
           imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto: 'Sustituir todos los objetivos organizacionales.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Fortalecer el desempeño estratégico organizacional.',
               esCorrecta: false,
             },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 13,
-          texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
-          barajarRespuestas: true,
-          opciones: [
             {
-              id: 'a',
-              texto: 'Verdadero',
+              id: 'c',
+              texto:
+                'Incrementar automáticamente la participación del mercado.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Optimizar las estrategias según los resultados obtenidos.',
               esCorrecta: true,
             },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto: 'Ha acertado la respuesta.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 14,
-          texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
+          texto: '¿Qué orienta la selección de una estrategia de mercadeo?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Las preferencias personales del directivo.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Los objetivos y el análisis estratégico.',
               esCorrecta: true,
             },
+            {
+              id: 'c',
+              texto: 'La cantidad de procesos administrativos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'El número de productos disponibles.',
+              esCorrecta: false,
+            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto: 'Ha acertado la respuesta.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 15,
+          texto: '¿Qué fortalece una decisión estratégica fundamentada?',
+          imagen: '@/assets/actividad/imagen5.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'La intuición del equipo directivo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'El incremento permanente de recursos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'El análisis objetivo de la información.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'La modificación continua de estrategias.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: 'Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 16,
+          texto: '¿Qué fortalece la competitividad de una organización?',
+          imagen: '@/assets/actividad/imagen1.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'La aplicación coherente de estrategias de mercadeo.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto:
+                'El incremento permanente de la estructura organizacional.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'La modificación constante de los procesos internos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'La ampliación continua del portafolio de productos.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: 'Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 17,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
+            '¿Qué permite identificar una oportunidad de mejora estratégica?',
+          imagen: '@/assets/actividad/imagen2.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'La estructura jerárquica de la organización.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'La interpretación de los resultados obtenidos.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'El número de competidores del mercado.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'La antigüedad de las estrategias implementadas.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: 'Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 18,
+          texto:
+            '¿Cuál es la finalidad del análisis estratégico de resultados?',
+          imagen: '@/assets/actividad/imagen3.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Sustituir el direccionamiento organizacional vigente.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Incrementar automáticamente la participación del mercado.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Fundamentar decisiones para optimizar las estrategias.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Establecer nuevos procesos administrativos internos.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: 'Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 19,
+          texto: '¿Qué integra la optimización estratégica organizacional?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto: 'Planeación, ejecución y evaluación de estrategias.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Diagnóstico, posicionamiento y seguimiento estratégico.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Objetivos, indicadores y estructura organizacional.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Análisis, evaluación y ajuste de estrategias.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto: 'Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 20,
+          texto: '¿Qué respalda una optimización estratégica efectiva?',
+          imagen: '@/assets/actividad/imagen5.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'El análisis objetivo de la información disponible.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'La sustitución periódica de todas las estrategias.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'El incremento constante de los recursos financieros.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'La ampliación permanente de la cobertura comercial.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto: 'Ha acertado la respuesta.',
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
       ],
