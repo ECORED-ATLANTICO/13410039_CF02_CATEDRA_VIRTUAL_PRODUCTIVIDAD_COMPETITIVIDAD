@@ -64,6 +64,10 @@ figcaption, table caption
   background-color: $color-primario
 .bg-primario-p10
   background-color: $color-primario-p10
+.bg-secundario-s5
+  background-color: $color-secundario-s5
+.bg-secundario-s10
+  background-color: $color-secundario-s10
 .bg-contenido-a5
   background-color: $color-acento-contenido-a5
 
@@ -110,6 +114,11 @@ figcaption, table caption
     left: -55px
     position: absolute
     content: url('../assets/curso/common/bg-1.png')
+  &--2::after
+    top: 0px
+    left: -55px
+    position: absolute
+    content: url('../assets/curso/common/bg-2.png')
 
 .z-2
   z-index: 2
@@ -118,6 +127,8 @@ figcaption, table caption
 .imgw-62
   width: 62px
   margin: 0 auto
+.imgw-68
+  width: 68px
 .imgw-125
   width: 125px
   margin: 0 auto
@@ -243,3 +254,46 @@ figcaption, table caption
 
   &__tiempo
     color: $color-sistema-texto !important
+
+.cursor-pointer.crd_hover_txt
+  cursor: pointer
+.crd_hover_txt
+  border-radius: 25px
+  position: relative  
+  padding: 0 !important
+  overflow: hidden !important  
+  &:hover    
+    .crd_hover_txt--body   
+      transition: all 0.5s cubic-bezier(0.42, 0, 0.58, 1) 
+      transform: translateY(0)
+
+  .crd_hover_txt--body
+    position: absolute
+    padding: 1.5rem
+    bottom: 0    
+    transition: all 0.5s cubic-bezier(0.42, 0, 0.58, 1)
+    transform: translateY(calc( 100% - 3.85rem ))
+    background-color: $color-secundario
+  
+  @media (min-width:1200px) and (max-width:1400px)  
+    .crd_hover_txt--body
+      p
+        font-size: 0.85em
+
+.tabs-a__tab
+  background-color: $color-primario
+
+.tabs-a
+  @media screen and (min-width: $bp-min-lg)
+    .col-lg-4.col-xl-3
+      width: 40% 
+    .col-lg-8.col-xl-9
+      width: 60%
+
+.acordion__activo
+  background-color: $color-secundario-s10
+.acordion__accion
+  .acordion__accion__btn--b
+    background-color: $color-acento-botones
+    border-color: $color-acento-botones
+    color: $white
