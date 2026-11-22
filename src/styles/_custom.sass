@@ -64,6 +64,8 @@ figcaption, table caption
   background-color: $color-primario
 .bg-primario-p10
   background-color: $color-primario-p10
+.bg-contenido-a5
+  background-color: $color-acento-contenido-a5
 
 .bg-img-primario
   background-image: url("../assets/curso/common/bg-text-primario.png")
@@ -72,6 +74,11 @@ figcaption, table caption
   background-repeat: no-repeat
 .bg-img-secundario
   background-image: url("../assets/curso/common/bg-text-secundario.png")
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
+.bg-img-terciario
+  background-image: url("../assets/curso/common/bg-text-terciario.png")
   background-size: cover
   background-position: center
   background-repeat: no-repeat
@@ -185,3 +192,54 @@ figcaption, table caption
   @media screen and (max-width: $bp-max-xs)
     padding-left: 0
     margin-left: 0
+
+.tarjetas-up
+  &__content
+    cursor: pointer
+    position: relative
+    overflow: hidden
+    border-radius: 10px
+    background-color: $color-acento-contenido-a5
+    &:hover
+      .tarjetas-up__content__image
+        top: 0
+    &__image
+      position: absolute
+      width: 100%
+      height: 100%
+      left: 0
+      top: -100%
+      transition: top 0.3s ease-in-out
+      img
+        width: 100%
+        height: 100%
+
+.slyder-a__tipo-a
+  @media screen and (max-width: $bp-min-md)
+    .slyder-a__btn--sigt
+      right: 0px !important
+    .slyder-a__btn--atrs
+      left: 0px !important
+  
+  .slyder-a__bullets
+    bottom: 30px !important
+
+.bg-audio
+  background: url('../assets/curso/common/bg-audio.png')
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
+  
+.tarjeta-audio
+  background-color: $white
+  &__texto
+    color: $color-sistema-texto !important
+
+  .tarjeta-audio__input input[type=range]
+    background-color: $color-acento-contenido !important
+
+  .audio__btn
+    background-color: $color-acento-botones !important
+
+  &__tiempo
+    color: $color-sistema-texto !important

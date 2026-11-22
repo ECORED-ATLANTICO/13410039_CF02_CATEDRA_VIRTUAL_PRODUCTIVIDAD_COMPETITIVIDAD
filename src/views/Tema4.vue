@@ -46,7 +46,7 @@
     #t_4_1.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 4.1 Importancia estratégica
 
-    img(data-aos="fade-up")(src="@/assets/curso/tema4/5.png", alt="")
+    img(src="@/assets/curso/tema4/5.png", alt="", data-aos="fade-up")
     .row.justify-content-center.z-2
       .col-lg-10.p-4(data-aos="fade-down")
         div.banner-text.shadow
@@ -299,18 +299,6 @@
             .p-4
               h5 Reflexión del capítulo
               p.mb-0 La integridad profesional se refleja en la disposición para analizar los resultados con objetividad, asumir las oportunidades de mejora como parte del aprendizaje organizacional y fundamentar las decisiones en evidencias antes que en percepciones o intereses particulares.
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 </template>
