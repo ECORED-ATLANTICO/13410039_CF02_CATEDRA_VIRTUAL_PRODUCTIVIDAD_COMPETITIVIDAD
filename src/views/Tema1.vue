@@ -18,7 +18,7 @@
         .bg-img-botones.bg-img-botones--3.p-4.rounded-4
           p.mb-0 En este capítulo se analizará la ventaja competitiva como fundamento de la optimización estratégica, abordando sus características, las condiciones que favorecen su generación, su relación con el direccionamiento organizacional y las estrategias de mercadeo, así como los criterios que permiten evaluarla dentro de un contexto competitivo.  
       .col-lg-7
-        figure
+        figure.d-none.d-lg-block
           img.mb-3.imgw-68(src="@/assets/curso/tema1/2.svg", alt="", data-aos="fade-up")
           p.mb-0 Las ventajas competitivas son las capacidades, recursos o características diferenciadoras que permiten a una organización destacarse frente a sus competidores y alcanzar una posición favorable en el mercado. Estas ventajas se desarrollan mediante la generación de valor para los clientes, la optimización de los procesos, la innovación y el aprovechamiento de las fortalezas empresariales, contribuyendo al cumplimiento de los objetivos estratégicos y al fortalecimiento de la competitividad. 
         
@@ -29,7 +29,7 @@
 
     p.mb-4.z-2 Las ventajas competitivas se clasifican según las estrategias que permiten a las organizaciones diferenciarse, optimizar costos o atender mercados específicos, fortaleciendo su posicionamiento y competitividad empresarial. 
 
-    .row.justify-content-center.cursor-pointer.mb-5.z-2
+    .row.justify-content-center.cursor-pointer.z-2
       .col-xl-4.col-lg-6.col-md-9.col-11.mb-4.mb-xl-0
         .crd_hover_txt(@mouseover="mostrarIndicador = false")
           .indicador--hover(v-if="mostrarIndicador")
@@ -191,7 +191,7 @@
               img(src="@/assets/curso/tema1/15.svg", alt="")
           .col-lg-11
             p.mb-0 Las fuentes de generación de la ventaja competitiva son los recursos, capacidades, conocimientos y condiciones que una organización aprovecha para desarrollar atributos diferenciadores y alcanzar una posición favorable frente a sus competidores. Su identificación permite reconocer oportunidades de mejoramiento, optimizar los procesos empresariales y generar valor para los clientes, contribuyendo al fortalecimiento de la competitividad y al cumplimiento de los objetivos estratégicos. 
-        p.mb-0 Las organizaciones pueden construir ventajas competitivas a partir de diferentes fuentes internas y externas, cuyo aprovechamiento depende de sus capacidades, las necesidades de los consumidores y las condiciones del mercado. 
+        p.mb-4.mb-lg-0 Las organizaciones pueden construir ventajas competitivas a partir de diferentes fuentes internas y externas, cuyo aprovechamiento depende de sus capacidades, las necesidades de los consumidores y las condiciones del mercado. 
       .col-sm-6.col-lg-3
         figure
           img(data-aos="fade-down-right", src="@/assets/curso/tema1/16.png", alt="")
@@ -261,7 +261,7 @@
     .row.justify-content-center.align-items-center.mb-4.mb-lg-5.z-2
       .col-lg-8
         p La evaluación de la ventaja competitiva consiste en analizar si los elementos diferenciadores identificados por la organización continúan generando valor y respondiendo a las condiciones del mercado. Este proceso permite valorar la pertinencia de las estrategias implementadas y reconocer oportunidades de fortalecimiento cuando las circunstancias del entorno evolucionan o aparecen nuevas condiciones competitivas. 
-        .bg-img-botones.bg-img-botones--2.p-4.rounded-4
+        .bg-img-botones.bg-img-botones--2.p-4.rounded-4.mb-4.mb-lg-0
           .row.justify-content-center.align-items-center
             .col-lg-1.d-none.d-lg-block.p-0
               figure

@@ -10,7 +10,7 @@
     .row.justify-content-center.align-items-center.mb-4.z-2
       .col-lg-8
         p En un mercado cada vez más competitivo, las organizaciones necesitan conocer cómo son percibidas por los consumidores y qué atributos influyen en sus decisiones de compra. Este análisis permite reconocer oportunidades de diferenciación, fortalecer la identidad empresarial y orientar estrategias que favorezcan la preferencia de los clientes frente a otras alternativas comerciales. 
-        .bg-img-botones.bg-img-botones--1.p-4.rounded-4
+        .bg-img-botones.bg-img-botones--1.p-4.rounded-4.mb-4.mb-lg-0
           p.mb-0 El posicionamiento en el mercado hace referencia al lugar que ocupa una marca, producto o servicio en la percepción de los consumidores, en comparación con las alternativas ofrecidas por sus competidores. Se construye a partir de atributos como la calidad, el precio, la innovación, la experiencia del cliente y los beneficios diferenciadores que ofrece la organización.  
       .col-sm-8.col-lg-4
         figure
@@ -43,14 +43,14 @@
         p.mb-0 El posicionamiento adquiere importancia porque proporciona un referente para evaluar la efectividad de las estrategias desarrolladas por la organización. Su análisis permite identificar si los elementos diferenciadores fortalecen realmente la posición competitiva de la empresa o si resulta necesario realizar ajustes para responder de manera más efectiva a las condiciones del mercado.
     
     .row.justify-content-center.align-items-center.z-2.mb-5
-      .col-lg-1
+      .col-lg-1.d-none.d-lg-block
         figure
           img(data-aos="fade-down-right", src="@/assets/curso/tema2/3.svg", alt="")
       .col-lg-11
         p.mb-0 Asimismo, el posicionamiento facilita la integración entre el direccionamiento estratégico, la planeación y las acciones de mercadeo, ya que permite valorar la coherencia entre los objetivos organizacionales y los resultados alcanzados. Esta relación fortalece los procesos de evaluación estratégica y proporciona información útil para orientar decisiones encaminadas al mejoramiento continuo. 
 
     .titulo-sexto.color-acento-contenido.mb-4
-      h5 Figura 4.
+      h5 Figura 2.
       span Relación entre la ventaja competitiva y las estrategias de mercadeo
     img.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema2/4-mob.png", alt="La figura titulada “Proceso de interpretación de la participación en el mercado”. Presenta un proceso secuencial de cinco etapas conectadas mediante flechas: participación obtenida, análisis del contexto, relación con las estrategias, interpretación de resultados y toma de decisiones. Cada etapa incluye un ícono relacionado con gráficos, análisis del entorno, estrategias, evaluación de resultados y decisiones.")
     img.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema2/4.png", alt="La figura titulada “Proceso de interpretación de la participación en el mercado”. Presenta un proceso secuencial de cinco etapas conectadas mediante flechas: participación obtenida, análisis del contexto, relación con las estrategias, interpretación de resultados y toma de decisiones. Cada etapa incluye un ícono relacionado con gráficos, análisis del entorno, estrategias, evaluación de resultados y decisiones.")
