@@ -258,8 +258,6 @@
     #t_4_4.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 4.4 Relación entre las estrategias y el posicionamiento 
 
-    p.mb-5.z-2 La ventaja competitiva constituye el elemento que sustenta la posición de la organización dentro del mercado y la capacidad para generar resultados comerciales favorables. Su fortalecimiento exige la implementación de estrategias que respondan a las necesidades del mercado, las características del consumidor y las condiciones del entorno. 
-
     .row.justify-content-center.align-items-center.mb-4.mb-lg-5
       .col-sm-6.col-lg-3
         figure

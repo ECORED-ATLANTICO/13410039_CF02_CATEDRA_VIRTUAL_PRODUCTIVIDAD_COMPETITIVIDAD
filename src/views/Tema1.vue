@@ -15,12 +15,12 @@
     
     .row.justify-content-center.z-2
       .col-lg-5
-        .bg-img-botones.bg-img-botones--3.p-4.rounded-4
+        .bg-img-botones.bg-img-botones--3.p-4.rounded-4.mb-4.mb-lg-0
           p.mb-0 En este capítulo se analizará la ventaja competitiva como fundamento de la optimización estratégica, abordando sus características, las condiciones que favorecen su generación, su relación con el direccionamiento organizacional y las estrategias de mercadeo, así como los criterios que permiten evaluarla dentro de un contexto competitivo.  
       .col-lg-7
         figure.d-none.d-lg-block
           img.mb-3.imgw-68(src="@/assets/curso/tema1/2.svg", alt="", data-aos="fade-up")
-          p.mb-0 Las ventajas competitivas son las capacidades, recursos o características diferenciadoras que permiten a una organización destacarse frente a sus competidores y alcanzar una posición favorable en el mercado. Estas ventajas se desarrollan mediante la generación de valor para los clientes, la optimización de los procesos, la innovación y el aprovechamiento de las fortalezas empresariales, contribuyendo al cumplimiento de los objetivos estratégicos y al fortalecimiento de la competitividad. 
+        p.mb-0 Las ventajas competitivas son las capacidades, recursos o características diferenciadoras que permiten a una organización destacarse frente a sus competidores y alcanzar una posición favorable en el mercado. Estas ventajas se desarrollan mediante la generación de valor para los clientes, la optimización de los procesos, la innovación y el aprovechamiento de las fortalezas empresariales, contribuyendo al cumplimiento de los objetivos estratégicos y al fortalecimiento de la competitividad. 
         
     .fullwidth-bg.fullwidth-bg--1
     separador
@@ -58,7 +58,7 @@
           .crd_hover_txt--body
             h4.mb-3 Enfoque o segmentación
             p.mb-0 Concentrar los recursos y estrategias empresariales en un segmento específico del mercado, atendiendo sus necesidades particulares de manera especializada.  
-            p.mb-0 #[strong Ejemplo:] una empresa de alimentos desarrolla productos adaptados a consumidores con necesidades alimentarias específica 
+            p.mb-0 #[strong Ejemplo:] una empresa de alimentos desarrolla productos adaptados a consumidores con necesidades alimentarias específica.
 
     separador
     #t_1_2.titulo-segundo.color-acento-contenido(data-aos="flip-up")
@@ -124,7 +124,7 @@
           .tarjeta.bg-img-primario
             .p-4
               h5 Ejemplo aplicado
-              p.mb-0 Después de analizar NovaMarket S.A.S. inició operaciones ofreciendo productos similares a los de otras empresas del sector, con el paso del tiempo identificó que competir únicamente por precio limitaba sus posibilidades de crecimiento. A partir de un análisis estratégico decidió fortalecer aspectos relacionados con el servicio al cliente, la disponibilidad de productos y la integración entre sus canales de venta, este cambio permitió comenzar a construir una ventaja competitiva basada en atributos diferenciadores y no únicamente en condiciones comerciales. 
+              p.mb-0 NovaMarket S.A.S. inició operaciones ofreciendo productos similares a los de otras empresas del sector, con el paso del tiempo identificó que competir únicamente por precio limitaba sus posibilidades de crecimiento. A partir de un análisis estratégico decidió fortalecer aspectos relacionados con el servicio al cliente, la disponibilidad de productos y la integración entre sus canales de venta, este cambio permitió comenzar a construir una ventaja competitiva basada en atributos diferenciadores y no únicamente en condiciones comerciales. 
 
     separador
     #t_1_3.titulo-segundo.color-acento-contenido(data-aos="flip-up")
@@ -305,6 +305,45 @@
 
     p.mb-5 La participación de mercado proporciona información relevante para evaluar el desempeño comercial y orientar las decisiones estratégicas de una organización. Entre sus principales aspectos se encuentran: 
 
+    .row.justify-content-center
+      .col-xl-10
+        TabsA.color-primario
+          .tarjeta.bg-primario-p10.p-4(titulo="Posicionamiento competitivo")
+            .row.justify-content-center.align-items-center
+              .col-lg-10
+                p.mb-0 Permite conocer la participación de la empresa frente a sus competidores dentro de un mercado definido. 
+              .col-lg-2.d-none.d-lg-block
+                figure
+                  img.imgh-61(src='@/assets/curso/tema1/25.svg', alt='')
+          .tarjeta.bg-primario-p10.p-4(titulo="Evaluación del desempeño")
+            .row.justify-content-center.align-items-center
+              .col-lg-10
+                p.mb-0 Facilita analizar los resultados comerciales y reconocer variaciones en la participación durante diferentes períodos. 
+              .col-lg-2.d-none.d-lg-block
+                figure
+                  img.imgh-61(src='@/assets/curso/tema1/26.svg', alt='')
+          .tarjeta.bg-primario-p10.p-4(titulo="Identificación de oportunidades")
+            .row.justify-content-center.align-items-center
+              .col-lg-10
+                p.mb-0 Ayuda a reconocer segmentos o mercados donde la organización puede ampliar su presencia comercial. 
+              .col-lg-2.d-none.d-lg-block
+                figure
+                  img.imgh-61(src='@/assets/curso/tema1/27.svg', alt='')
+          .tarjeta.bg-primario-p10.p-4(titulo="Formulación de estrategias")
+            .row.justify-content-center.align-items-center
+              .col-lg-10
+                p.mb-0 Proporciona información para orientar decisiones relacionadas con precios, productos, distribución y promoción. 
+              .col-lg-2.d-none.d-lg-block
+                figure
+                  img.imgh-61(src='@/assets/curso/tema1/28.svg', alt='')
+          .tarjeta.bg-primario-p10.p-4(titulo="Seguimiento de resultados")
+            .row.justify-content-center.align-items-center
+              .col-lg-10
+                p.mb-0 Contribuye a verificar el cumplimiento de los objetivos comerciales y evaluar la efectividad de las estrategias implementadas. 
+              .col-lg-2.d-none.d-lg-block
+                figure
+                  img.imgh-61(src='@/assets/curso/tema1/29.svg', alt='')
+
     separador
     #t_1_9.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 1.9 Cálculo de la cuota de participación en el mercado 
@@ -314,7 +353,7 @@
         p La cuota de participación se calcula relacionando las ventas de una empresa con las ventas totales del mercado, considerando el mismo producto o categoría, territorio y período de análisis. 
         .bg-img-botones.bg-img-botones--4.p-4.rounded-4.mb-3
           p.mb-0 #[strong Cuota de mercado (%)] = (ventas de la empresa / ventas totales del mercado) / 100 
-        p.mb-4.mb-lg-0 Las ventas pueden expresarse en unidades comercializadas o en valor monetario. Es importante utilizar la misma unidad de medida en ambos componentes del cálculo 
+        p.mb-4.mb-lg-0 Las ventas pueden expresarse en unidades comercializadas o en valor monetario. Es importante utilizar la misma unidad de medida en ambos componentes del cálculo.
       .col-sm-6.col-lg-3
         figure
           img(data-aos="fade-down-right", src="@/assets/curso/tema1/23.png", alt="")

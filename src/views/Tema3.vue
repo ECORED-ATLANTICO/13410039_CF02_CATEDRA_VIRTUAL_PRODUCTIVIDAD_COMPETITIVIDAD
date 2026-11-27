@@ -33,13 +33,7 @@
         figure
           img.mb-4.mb-lg-0(src="@/assets/curso/tema3/4.png", alt="" data-aos="zoom-in-down")
 
-    p.mb-5.z-2 Desde esta perspectiva, un indicador no representa únicamente un dato o una cifra. Su utilidad estratégica radica en la capacidad para relacionar los resultados obtenidos con los objetivos organizacionales, permitiendo identificar fortalezas, reconocer oportunidades de mejora y sustentar procesos de optimización de las estrategias de mercadeo. 
-
-    .fullwidth-bg.fullwidth-bg--1
-    .titulo-con-imagen.mb-5.z-2(data-aos="fade-right")
-      .titulo-con-imagen__fondo
-        img.titulo-con-imagen__imagen(src="@/assets/curso/common/icon-title.svg")
-        h3.titulo-con-imagen__texto Relación entre el posicionamiento y la ventaja competitiva
+    p.mb-4.z-2 Desde esta perspectiva, un indicador no representa únicamente un dato o una cifra. Su utilidad estratégica radica en la capacidad para relacionar los resultados obtenidos con los objetivos organizacionales, permitiendo identificar fortalezas, reconocer oportunidades de mejora y sustentar procesos de optimización de las estrategias de mercadeo. 
     
     .row.justify-content-center.align-items-stretch
       .col-9.col-sm-6.col-lg-4.col-xl-3.mb-4.mb-xl-0
@@ -140,28 +134,28 @@
         AcordionA(tipo="b" clase-tarjeta="tarjeta bg-secundario-s5")
           div(titulo="Claridad")
             p.mb-0 Expresa de manera precisa qué se desea medir, facilitando su comprensión e interpretación por parte de los responsables. 
-            p.mb-0 #[strong Ejemplo]: Definir el porcentaje de crecimiento de las ventas anuales. 
+            p.mb-0 #[strong Ejemplo]: definir el porcentaje de crecimiento de las ventas anuales. 
           div(titulo="Relevancia")
             p.mb-0 Mantiene relación directa con los objetivos estratégicos y proporciona información útil para evaluar el desempeño organizacional.    
-            p.mb-0 #[strong Ejemplo]: Medir la participación de mercado para evaluar una estrategia de expansión comercial. 
+            p.mb-0 #[strong Ejemplo]: medir la participación de mercado para evaluar una estrategia de expansión comercial. 
           div(titulo="Medición")
             p.mb-0 Permite cuantificar o valorar los resultados mediante datos y criterios previamente establecidos. 
-            p.mb-0 #[strong Ejemplo]: Calcular el porcentaje de clientes satisfechos a partir de encuestas. 
+            p.mb-0 #[strong Ejemplo]: calcular el porcentaje de clientes satisfechos a partir de encuestas. 
           div(titulo="Confiabilidad")
             p.mb-0 Utiliza información verificable y procedimientos consistentes que favorecen la precisión de los resultados. 
-            p.mb-0 #[strong Ejemplo]: Obtener los datos de ventas directamente del sistema de facturación. 
+            p.mb-0 #[strong Ejemplo]: obtener los datos de ventas directamente del sistema de facturación. 
           div(titulo="Comparabilidad")
             p.mb-0 Facilita contrastar resultados entre diferentes períodos, áreas o referentes, utilizando criterios de medición equivalentes. 
-            p.mb-0 #[strong Ejemplo]: Comparar la participación de mercado del año actual con la del anterior. 
+            p.mb-0 #[strong Ejemplo]: comparar la participación de mercado del año actual con la del anterior. 
           div(titulo="Oportunidad")
             p.mb-0 Proporciona información en el momento adecuado para identificar desviaciones y orientar decisiones estratégicas. 
-            p.mb-0 #[strong Ejemplo]: Revisar mensualmente el cumplimiento de las metas comerciales. 
+            p.mb-0 #[strong Ejemplo]: revisar mensualmente el cumplimiento de las metas comerciales. 
           div(titulo="Viabilidad")
             p.mb-0 Considera la disponibilidad de datos, recursos y herramientas necesarios para realizar su medición. 
-            p.mb-0 #[strong Ejemplo]: Utilizar registros comerciales existentes para calcular la tasa de recompra. 
+            p.mb-0 #[strong Ejemplo]: utilizar registros comerciales existentes para calcular la tasa de recompra. 
           div(titulo="Sensibilidad al cambio")
             p.mb-0 Permite identificar variaciones relevantes en el desempeño como resultado de las condiciones del entorno o las acciones implementadas. 
-            p.mb-0 #[strong Ejemplo]: Detectar cambios en la tasa de conversión después de una campaña digital 
+            p.mb-0 #[strong Ejemplo]: detectar cambios en la tasa de conversión después de una campaña digital. 
 
     separador
     #t_3_4.titulo-segundo.color-acento-contenido(data-aos="flip-up")
@@ -199,7 +193,7 @@
             p.mb-0 #[strong Ejemplo]: una empresa obtiene un margen de utilidad neta del 15 % sobre sus ventas. 
           .tarjeta.bg-primario-p10.p-4(titulo="Competitividad")
             p.mb-0 Permite evaluar el desempeño de la organización frente a sus competidores, considerando su participación, diferenciación y resultados en el mercado. 
-            p.mb-0 #[strong Ejemplo]: una empresa aumenta su participación de mercad del 12 % al 16 % durante un año. 
+            p.mb-0 #[strong Ejemplo]: una empresa aumenta su participación de mercado del 12 % al 16 % durante un año. 
           .tarjeta.bg-primario-p10.p-4(titulo="Satisfacción del cliente")
             p.mb-0 Valora el nivel de satisfacción de los consumidores respecto a los productos, servicios y experiencias proporcionadas por la organización. 
             p.mb-0 #[strong Ejemplo]: una encuesta determina que el 92 % de los clientes se encuentra satisfecho con el servicio recibido. 
@@ -365,7 +359,7 @@
         :style="{'background-image': `url(${require_src('@/assets/curso/tema3/22.png')})`}"
       )
       .bloque-texto-g__texto.p-4
-        p.mb-0 El posicionamiLos indicadores de gestión estratégica constituyen un soporte para la toma de decisiones porque proporcionan información objetiva acerca del comportamiento de las estrategias implementadas. Su análisis permite establecer prioridades, valorar alternativas y seleccionar acciones que respondan de manera más adecuada a las condiciones del mercado y a los objetivos organizacionales.  
+        p.mb-0 Los indicadores de gestión estratégica constituyen un soporte para la toma de decisiones porque proporcionan información objetiva acerca del comportamiento de las estrategias implementadas. Su análisis permite establecer prioridades, valorar alternativas y seleccionar acciones que respondan de manera más adecuada a las condiciones del mercado y a los objetivos organizacionales.  
 
     .row.justify-content-center.align-items-center.mb-4
       .col-lg-1.d-none.d-lg-block
@@ -390,28 +384,19 @@
               figure
                 img.imgw-190.mb-4.mb-sm-0(src="@/assets/curso/common/mic.png", alt="")
             .col-sm-8.col-lg-7
+              p Lo invitamos al siguiente pódcast:
               TarjetaAudio.mb-3(
                 texto="Indicadores como soporte para la toma de decisiones"
                 tiempo
-                :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
+                :audio="require_src('@/assets/curso/podcast/13410039_CF02_podcast_02.mp3')"
                 @audio-hover="mostrarIndicadorTarjetaAudio = false")
-
-    .bg-primario.mb-4.z-2(data-aos="fade-up")
-      .row.justify-content-center.align-items-center
-        .col-lg
-          .p-4
-            p.mb-0(data-aos="fade-up") Los indicadores de gestión estratégica de mercadeo permiten transformar los resultados obtenidos por una organización en información útil para la toma de decisiones, su interpretación favorece el seguimiento de las estrategias, la identificación de oportunidades de mejora y la evaluación del cumplimiento de los objetivos organizacionales, fortaleciendo la capacidad de respuesta frente a las condiciones cambiantes del mercado. El análisis desarrollado en este capítulo proporciona las bases para comprender el siguiente tema del componente: 
-        .col-lg-auto
-          figure
-            img(src='@/assets/curso/tema3/24.png', alt='')
 
     .row.justify-content-center
       .col-xl-10
         .bg-img-botones.bg-img-botones--2.p-4.rounded-4.mb-4
           .row.justify-content-center.align-items-center
             .col-lg-11
-              h5 los tipos de estrategias. 
-              p.mb-0 A partir de este conocimiento será posible valorar cómo las organizaciones seleccionan, evalúan y ajustan sus estrategias de mercadeo con el propósito de optimizar su desempeño y consolidar ventajas competitivas sostenibles. 
+              p.mb-0 Los indicadores de gestión estratégica de mercadeo permiten transformar los resultados obtenidos por una organización en información útil para la toma de decisiones, su interpretación favorece el seguimiento de las estrategias, la identificación de oportunidades de mejora y la evaluación del cumplimiento de los objetivos organizacionales, fortaleciendo la capacidad de respuesta frente a las condiciones cambiantes del mercado. El análisis desarrollado en este capítulo proporciona las bases para comprender el siguiente tema del componente: los tipos de estrategias. A partir de este conocimiento será posible valorar cómo las organizaciones seleccionan, evalúan y ajustan sus estrategias de mercadeo con el propósito de optimizar su desempeño y consolidar ventajas competitivas sostenibles. 
             .col-lg-1.d-none.d-lg-block.p-0
               figure
                 img.imgw-62(src="@/assets/curso/tema3/25.svg", alt="")

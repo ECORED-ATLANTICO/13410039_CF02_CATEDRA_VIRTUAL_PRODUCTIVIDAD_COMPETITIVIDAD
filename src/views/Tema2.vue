@@ -58,7 +58,7 @@
     separador
 
     #t_2_2.titulo-segundo.color-acento-contenido(data-aos="flip-up")
-      h2 2.2 Concepto y características
+      h2 2.2 Propósito del posicionamiento
     
     .fullwidth-bg.fullwidth-bg--1
     .bg-primario.mb-5.z-2(data-aos="fade-up")
@@ -96,26 +96,26 @@
             .row.justify-content-center.mb-3
               .col-6
                 img.imgw-125.mb-3(src='@/assets/curso/tema2/8.png' alt='')
-            h5.mb-3.text-center Fortalecer el reconocimiento
-            p.mb-0.text-center Facilitar la identificación y recordación de la marca mediante atributos y mensajes coherentes con su propuesta de valor. 
+            h5.mb-3.text-center Generar preferencia 
+            p.mb-0.text-center Desarrollar una percepción favorable que motive a los consumidores a seleccionar la oferta empresarial frente a otras alternativas. 
           .tarjeta.bg-primario-p10.p-4.pt-5
             .row.justify-content-center.mb-3
               .col-6
                 img.imgw-125.mb-3(src='@/assets/curso/tema2/9.png' alt='')
-            h5.mb-3.text-center Fortalecer el reconocimiento
-            p.mb-0.text-center Facilitar la identificación y recordación de la marca mediante atributos y mensajes coherentes con su propuesta de valor. 
+            h5.mb-3.text-center Comunicar la propuesta de valor
+            p.mb-0.text-center Transmitir los beneficios y atributos que hacen relevante la oferta para las necesidades y expectativas del mercado objetivo. 
           .tarjeta.bg-primario-p10.p-4.pt-5
             .row.justify-content-center.mb-3
               .col-6
                 img.imgw-125.mb-3(src='@/assets/curso/tema2/10.png' alt='')
-            h5.mb-3.text-center Fortalecer el reconocimiento
-            p.mb-0.text-center Facilitar la identificación y recordación de la marca mediante atributos y mensajes coherentes con su propuesta de valor. 
+            h5.mb-3.text-center Consolidar la identidad de marca
+            p.mb-0.text-center Mantener una imagen coherente que refleje los valores, características y atributos diferenciadores de la organización. 
           .tarjeta.bg-primario-p10.p-4.pt-5
             .row.justify-content-center.mb-3
               .col-6
                 img.imgw-125.mb-3(src='@/assets/curso/tema2/11.png' alt='')
-            h5.mb-3.text-center Fortalecer el reconocimiento
-            p.mb-0.text-center Facilitar la identificación y recordación de la marca mediante atributos y mensajes coherentes con su propuesta de valor. 
+            h5.mb-3.text-center Fortalecer la posición competitiva
+            p.mb-0.text-center Contribuir a mantener una presencia favorable en el mercado mediante estrategias que generen valor y respondan a las condiciones del entorno. 
 
     .row.justify-content-center
       .col-xl-10
@@ -249,7 +249,7 @@
                     div.my-lg-4.mb-5
                       h5 Accesibilidad y distribución 
                       p.mb-0 Facilita el acceso a los productos o servicios mediante canales comerciales, disponibilidad y condiciones de compra del mercado. 
-                      p.mb-5 #[strong Ejemplo]: ofrecer el producto en tiendas físicas, en línea y con entrega a domicilio facilita la compra y amplia su alcance. 
+                      p.mb-5 #[strong Ejemplo]: ofrecer el producto en tiendas físicas, en línea y con entrega a domicilio facilita la compra y amplía su alcance. 
                 .row.justify-content-center.align-items-center
                   .col-9.col-lg-9
                     div.my-lg-4.mb-5
@@ -347,10 +347,11 @@
               figure
                 img.imgw-190.mb-4.mb-sm-0(src="@/assets/curso/common/mic.png", alt="")
             .col-sm-8.col-lg-7
+              p Lo invitamos al siguiente pódcast:
               TarjetaAudio.mb-3(
                 texto="Posicionamiento como ventaja estratégica"
                 tiempo
-                :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
+                :audio="require_src('@/assets/curso/podcast/13410039_CF02_podcast_01.mp3')"
                 @audio-hover="mostrarIndicadorTarjetaAudio = false")
  
     .bloque-texto-g.bloque-texto-g--inverso.color-secundario.p-3.p-sm-4.p-md-5.mb-5
