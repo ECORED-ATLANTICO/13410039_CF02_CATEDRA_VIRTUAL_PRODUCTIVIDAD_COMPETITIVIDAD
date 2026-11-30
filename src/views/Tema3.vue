@@ -373,8 +373,8 @@
         .titulo-sexto.color-acento-contenido.mb-4
           h5 Figura 3.
           span Utilidad de los indicadores en la toma de decisiones
-        img.mb-2.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema3/23-mob.svg", alt="La figura presenta un esquema visual que explica cómo la información obtenida a partir del seguimiento organizacional apoya la toma de decisiones. En el centro se ubica la idea principal, alrededor de la cual se disponen varios recuadros conectados mediante flechas, lo que indica una relación directa entre el análisis de resultados y la orientación de las acciones empresariales. Cada bloque incorpora escenas de contextos laborales, personas en actividades de evaluación y elementos gráficos que refuerzan la comprensión del contenido. En conjunto, la imagen muestra que la interpretación de la información permite valorar avances, identificar ajustes y orientar procesos de mejora dentro de la organización.")
-        img.mb-2.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema3/23.svg", alt="La figura presenta un esquema visual que explica cómo la información obtenida a partir del seguimiento organizacional apoya la toma de decisiones. En el centro se ubica la idea principal, alrededor de la cual se disponen varios recuadros conectados mediante flechas, lo que indica una relación directa entre el análisis de resultados y la orientación de las acciones empresariales. Cada bloque incorpora escenas de contextos laborales, personas en actividades de evaluación y elementos gráficos que refuerzan la comprensión del contenido. En conjunto, la imagen muestra que la interpretación de la información permite valorar avances, identificar ajustes y orientar procesos de mejora dentro de la organización.")
+        img.mb-2.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema3/23-mob.svg", alt="La figura describe cuatro utilidades de los indicadores en la toma de decisiones: analizar el comportamiento de una estrategia para mantenerla, fortalecerla o ajustarla; evaluar la evolución de los resultados; verificar el cumplimiento de los objetivos y valorar la efectividad de las decisiones implementadas; e identificar oportunidades de mejora para orientar procesos de optimización estratégica.")
+        img.mb-2.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema3/23.svg", alt="La figura describe cuatro utilidades de los indicadores en la toma de decisiones: analizar el comportamiento de una estrategia para mantenerla, fortalecerla o ajustarla; evaluar la evolución de los resultados; verificar el cumplimiento de los objetivos y valorar la efectividad de las decisiones implementadas; e identificar oportunidades de mejora para orientar procesos de optimización estratégica.")
 
     .row.justify-content-center.align-items-center.mb-5
       .col-xl-10
@@ -386,7 +386,7 @@
             .col-sm-8.col-lg-7
               p Lo invitamos al siguiente pódcast:
               TarjetaAudio.mb-3(
-                texto="Indicadores como soporte para la toma de decisiones"
+                texto="Indicadores para decidir estratégicamente"
                 tiempo
                 :audio="require_src('@/assets/curso/podcast/13410039_CF02_podcast_02.mp3')"
                 @audio-hover="mostrarIndicadorTarjetaAudio = false")

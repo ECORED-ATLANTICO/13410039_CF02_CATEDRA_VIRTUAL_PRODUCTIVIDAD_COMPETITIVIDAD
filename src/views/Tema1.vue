@@ -58,7 +58,7 @@
           .crd_hover_txt--body
             h4.mb-3 Enfoque o segmentación
             p.mb-0 Concentrar los recursos y estrategias empresariales en un segmento específico del mercado, atendiendo sus necesidades particulares de manera especializada.  
-            p.mb-0 #[strong Ejemplo:] una empresa de alimentos desarrolla productos adaptados a consumidores con necesidades alimentarias específica.
+            p.mb-0 #[strong Ejemplo:] una empresa de alimentos desarrolla productos adaptados a consumidores con necesidades alimentarias específicas.
 
     separador
     #t_1_2.titulo-segundo.color-acento-contenido(data-aos="flip-up")
@@ -136,7 +136,7 @@
       .row.justify-content-center.align-items-center
         .col-lg
           .p-4
-            p.mb-0(data-aos="fade-up") Cuando una organización identifica claramente aquello que la diferencia de sus competidores dispone de mejores condiciones para priorizar recursos, fortalecer su posicionamiento y orientar la toma de decisiones hacia aquellos aspectos que generan mayor valor para los clientes y respaldan el cumplimiento de los objetivos organizacionales. 
+            p.mb-0(data-aos="fade-up") Cuando una organización identifica claramente aquello que la diferencia de sus competidores, dispone de mejores condiciones para priorizar recursos, fortalecer su posicionamiento y orientar la toma de decisiones hacia aquellos aspectos que generan mayor valor para los clientes y respaldan el cumplimiento de los objetivos organizacionales. 
         .col-lg-auto
           figure
             img(src='@/assets/curso/tema1/13.png', alt='')
@@ -250,8 +250,8 @@
     .titulo-sexto.color-acento-contenido.mb-4.z-2
       h5 Figura 1.
       span Relación entre la ventaja competitiva y las estrategias de mercadeo
-    img.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema1/19-mob.svg", alt="La figura muestra la ventaja competitiva dentro del proceso estratégico. Presenta un proceso horizontal de cinco etapas conectadas mediante flechas: análisis del mercado, identificación de capacidades organizacionales, determinación de elementos diferenciadores, construcción de ventaja competitiva y fortalecimiento de la competitividad. A la derecha, un texto explica que la ventaja competitiva surge de integrar el conocimiento del mercado con las capacidades de la organización y que resulta de un proceso estratégico orientado a generar diferenciación y valor. La composición utiliza ilustraciones relacionadas con análisis de mercado, capacidades organizacionales, diferenciación, logro y crecimiento, junto con una representación de un equipo empresarial trabajando.")
-    img.d-none.d-sm-block.z-2(data-aos="fade-up", src="@/assets/curso/tema1/19.svg", alt="La figura muestra la ventaja competitiva dentro del proceso estratégico. Presenta un proceso horizontal de cinco etapas conectadas mediante flechas: análisis del mercado, identificación de capacidades organizacionales, determinación de elementos diferenciadores, construcción de ventaja competitiva y fortalecimiento de la competitividad. A la derecha, un texto explica que la ventaja competitiva surge de integrar el conocimiento del mercado con las capacidades de la organización y que resulta de un proceso estratégico orientado a generar diferenciación y valor. La composición utiliza ilustraciones relacionadas con análisis de mercado, capacidades organizacionales, diferenciación, logro y crecimiento, junto con una representación de un equipo empresarial trabajando.")
+    img.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema1/19-mob.svg", alt="La figura describe cinco etapas para desarrollar una ventaja competitiva: análisis del mercado, identificación de capacidades organizacionales, determinación de elementos diferenciadores, construcción de la ventaja competitiva y fortalecimiento de la competitividad mediante la mejora continua y la generación de valor para el cliente y la organización.")
+    img.d-none.d-sm-block.z-2(data-aos="fade-up", src="@/assets/curso/tema1/19.svg", alt="La figura describe cinco etapas para desarrollar una ventaja competitiva: análisis del mercado, identificación de capacidades organizacionales, determinación de elementos diferenciadores, construcción de la ventaja competitiva y fortalecimiento de la competitividad mediante la mejora continua y la generación de valor para el cliente y la organización.")
 
     .fullwidth-bg.fullwidth-bg--2
     separador
@@ -292,7 +292,7 @@
         :style="{'background-image': `url(${require_src('@/assets/curso/tema1/6.png')})`}"
       )
       .bloque-texto-g__texto.p-4
-        p.mb-0 La cuota de participación en el mercado representa la proporción del mercado que una organización alcanza dentro del sector en el que desarrolla sus actividades, dentro de un periodo determinado. Mas que un dato cuantitativo, constituye un referente estratégico que permite valorar el alcance de las acciones implementadas y comprender la posición que ocupa la organización frente a sus competidores.  
+        p.mb-0 La cuota de participación en el mercado representa la proporción del mercado que una organización alcanza dentro del sector en el que desarrolla sus actividades, dentro de un periodo determinado. Más que un dato cuantitativo, constituye un referente estratégico que permite valorar el alcance de las acciones implementadas y comprender la posición que ocupa la organización frente a sus competidores.  
 
     .row.justify-content-center.mb-4.mb-lg-5.z-2
       .col-xl-10

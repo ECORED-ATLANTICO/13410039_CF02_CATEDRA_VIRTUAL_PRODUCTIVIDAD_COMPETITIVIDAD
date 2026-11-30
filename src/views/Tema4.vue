@@ -124,7 +124,7 @@
           .col-lg-5
             h5 Diferenciación 
             p.mb-0 Destaca atributos, características o beneficios que permiten distinguir la oferta empresarial frente a las alternativas de los competidores. 
-            p.mb-4.mb-lg-0 #[strong Ejemplo]: una marca de calzado ofrece diseños personalizados y materiales sostenibles para atraver el mercado. 
+            p.mb-4.mb-lg-0 #[strong Ejemplo]: una marca de calzado ofrece diseños personalizados y materiales sostenibles para atraer consumidores que valoran estos atributos.
           .col-sm-10.col-lg-6
             figure
               img(src="@/assets/curso/tema4/10.png", alt="")

@@ -18,7 +18,7 @@
     
     .row.justify-content-center.align-items-center.mb-4
       .col-xl-10
-        p.mb-0 Su análisis permite identificar cómo es reconocida la oferta empresarial, evaluar su relación con las necesidades del mercado y desarrollar estrategias que fortalezcan la preferencia, la recordación de marca y la competitividad 
+        p.mb-0 Su análisis permite identificar cómo es reconocida la oferta empresarial, evaluar su relación con las necesidades del mercado y desarrollar estrategias que fortalezcan la preferencia, la recordación de marca y la competitividad.
 
     .row.justify-content-center.z-2
       .col-xl-10.mb-4
@@ -51,7 +51,7 @@
 
     .titulo-sexto.color-acento-contenido.mb-4
       h5 Figura 2.
-      span Relación entre la ventaja competitiva y las estrategias de mercadeo
+      span Construcción estratégica del posicionamiento
     img.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema2/4-mob.png", alt="La figura titulada “Proceso de interpretación de la participación en el mercado”. Presenta un proceso secuencial de cinco etapas conectadas mediante flechas: participación obtenida, análisis del contexto, relación con las estrategias, interpretación de resultados y toma de decisiones. Cada etapa incluye un ícono relacionado con gráficos, análisis del entorno, estrategias, evaluación de resultados y decisiones.")
     img.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema2/4.png", alt="La figura titulada “Proceso de interpretación de la participación en el mercado”. Presenta un proceso secuencial de cinco etapas conectadas mediante flechas: participación obtenida, análisis del contexto, relación con las estrategias, interpretación de resultados y toma de decisiones. Cada etapa incluye un ícono relacionado con gráficos, análisis del entorno, estrategias, evaluación de resultados y decisiones.")
 
@@ -237,7 +237,7 @@
                     div.my-lg-4.mb-5
                       h5 Experiencia del cliente 
                       p.mb-0 Considera las interacciones durante la compra, el uso y la atención posterior, influyendo en la satisfacción y preferencia del consumidor. 
-                      p.mb-5 #[strong Ejemplo]: una atención amable, ágil y son solución oportuna de inconvenientes, genera una experiencia positiva y fideliza al cliente. 
+                      p.mb-5 #[strong Ejemplo]: una atención amable, ágil y con solución oportuna de inconvenientes, genera una experiencia positiva y fideliza al cliente. 
                 .row.justify-content-center.align-items-center
                   .col-9.col-lg-9
                     div.my-lg-4.mb-5
